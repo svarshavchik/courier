@@ -1,3 +1,11 @@
+0.73.3
+
+2026-11-17  Sam Varshavchik  <mrsam@courier-mta.com>
+
+	* cramlib.c (auth_cram_callback): Reject misconfigured cRAM
+	authentication, do not allow empty passwords. Reported by
+	Dickson Wu <dickson.wu@certik.com>.
+
 0.73.0
 
 2026-04-24  Sam Varshavchik  <mrsam@courier-mta.com>

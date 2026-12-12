@@ -166,7 +166,7 @@ unsigned i;
 static const char hex[]="0123456789abcdef";
 int	rc;
 
-	if (!a->clearpasswd)
+	if (!a->clearpasswd || !*a->clearpasswd)
 		return (-1);
 
 	/*
